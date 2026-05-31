@@ -1,0 +1,6 @@
+{
+  "name": "Noir Downloader",
+  "description": "An advanced, high-contrast monochrome media downloader powered by Room and Firebase architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
